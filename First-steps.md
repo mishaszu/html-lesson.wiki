@@ -1,0 +1,1 @@
+Small guide how to prepare your local environment to make yourself comfortable with writing code.
