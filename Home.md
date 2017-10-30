@@ -5,6 +5,22 @@ The goal of this wiki is to introduce you to HTML & CSS elements necessary to fi
 
 This simple guide should lead you to web development fundamentals. After finishing this course you should gain enough to build a layout for your own website. It's a good start on your road to becoming advance frontend developer.
 
+## Exercises:
+*Every exercise contains syllabus with explanation and tips.
+
+1) [HTML introduction](https://github.com/mishaszu/html-lesson/wiki/Exercise-1)
+2) HTML tags
+3) HTML nesting
+4) CSS introduction
+5) Creating layout
+6) First website
+7) Vertical positioning
+8) Play with grid
+9) Dropdowns
+10) Animation
+11) Multi-page website
+12) Single-page website
+
 ## Goals:
 - Learn HTML structure
 - Learn HTML behavior
