@@ -1,0 +1,30 @@
+# Welcome to the html-lesson wiki!
+
+I will explain you basics of HTML & CSS.
+The goal of this wiki is to introduce you to HTML & CSS elements necessary to finish repository exercises.
+
+This simple guide should lead you to web development fundamentals. After finishing this course you should gain enough to build a layout for your own website. It's a good start on your road to becoming advance frontend developer.
+
+## Goals:
+- Learn HTML structure
+- Learn HTML behavior
+- Learn HTML good practices
+- Learn basics of debugging
+- Learn CSS
+- Learn CSS basic concepts
+- Learn CSS in real webpage usage
+
+## Table of Contents:
+- Introduction to HTML
+  - Basic HTML tags
+    - Head tag explanation 
+    - Body tag explanation
+    - Basic tags examples
+  - Basic HTML semantic
+  - Advance HTML tags
+- Introduction to CSS
+  - Basic CSS attributes
+  - Building layout
+  - Vertical positioning
+  - Real webpage layouts
+  - CSS animations
