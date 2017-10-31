@@ -49,3 +49,11 @@ This simple guide should lead you to web development fundamentals. After finishi
   - Vertical positioning
   - Real webpage layouts
   - CSS animations
+
+## Issues / Problems
+If you have any problems with exercises or descriptions write new Issue
+- [Go to issues page](https://github.com/mishaszu/html-lesson/issues)
+- Click **New issue** green button on right
+- Describe your issue
+- Add **Mishaszu** on *Assignee* section on right
+- Submit issue
