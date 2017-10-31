@@ -14,7 +14,6 @@ This simple guide should lead you to web development fundamentals. After finishi
 *Every exercise contains syllabus with explanation and tips.*
 
 1) [HTML introduction](https://github.com/mishaszu/html-lesson/wiki/Exercise-1)
-2) HTML tags
 3) HTML nesting
 4) CSS introduction
 5) Creating layout
