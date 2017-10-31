@@ -18,3 +18,15 @@ git checkout {remote} [branch]
 ```
 - {remote} is optional remote name. If you want to download branch from remote repository and use it as current branch. If you omit this section git will look for branch on your local machine.
 - [branch] is name of the branch you want to checkout.
+** How to checkout to new branch**
+```
+git checkout -b [branch]
+```
+- *-b* tells your computer to create new branch
+- [branch] is name of the branch you want to create.
+
+## git add
+
+## git commit
+
+## git push
