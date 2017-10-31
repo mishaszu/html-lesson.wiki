@@ -1,3 +1,5 @@
-# Play with grid
+# Play with dropdown
 
-Learn how you can use *display* to present your content. Find out how style change can affect your website.
+Learn how you can use *display* to present your content. Create real website dropdown.
+
+##
