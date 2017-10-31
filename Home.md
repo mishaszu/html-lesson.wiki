@@ -14,16 +14,16 @@ This simple guide should lead you to web development fundamentals. After finishi
 *Every exercise contains syllabus with explanation and tips.*
 
 1) [HTML introduction](https://github.com/mishaszu/html-lesson/wiki/Exercise-1)
-3) HTML nesting
-4) CSS introduction
-5) Creating layout
-6) First website
-7) Vertical positioning
-8) Play with grid
-9) Dropdowns
-10) Animation
-11) Multi-page website
-12) Single-page website
+2) HTML nesting
+3) CSS introduction
+4) Creating layout
+5) First website
+6) Vertical positioning
+7) Play with grid
+8) Dropdowns
+9) Animation
+10) Multi-page website
+11) Single-page website
 
 ## Goals:
 - Learn HTML structure
