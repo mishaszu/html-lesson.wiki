@@ -14,4 +14,4 @@ Here is a bunch of packages that makes your life easier:
 3) Turn on indentation
 Go to Atom settings (CTRL+,) to 'Editor' tab and find **Show Indent Guide**. Check out the box.
 
-4) Learn git basics to manage you repository
+4) [Set up git](https://github.com/mishaszu/html-lesson/wiki/Git-first-steps)
