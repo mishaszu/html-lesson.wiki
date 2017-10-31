@@ -19,7 +19,7 @@ This simple guide should lead you to web development fundamentals. After finishi
 4) Creating layout
 5) First website
 6) Vertical positioning
-7) Play with grid
+7) [Play with display](https://github.com/mishaszu/html-lesson/wiki/Exercise-7)
 8) Dropdowns
 9) Animation
 10) Multi-page website
