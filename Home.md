@@ -6,7 +6,9 @@ The goal of this wiki is to introduce you to HTML & CSS elements necessary to fi
 This simple guide should lead you to web development fundamentals. After finishing this course you should gain enough to build a layout for your own website. It's a good start on your road to becoming advance frontend developer.
 
 ## First step
-[Follow this guide before you start typing code.](https://github.com/mishaszu/html-lesson/wiki/First-steps)
+- [Set up your IDE](https://github.com/mishaszu/html-lesson/wiki/First-steps)
+- [Set up git](https://github.com/mishaszu/html-lesson/wiki/Git-first-steps)
+- [Learn git basic commands](https://github.com/mishaszu/html-lesson/wiki/Git-commands)
 
 ## Exercises:
 *Every exercise contains syllabus with explanation and tips.*
